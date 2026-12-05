@@ -1,5 +1,7 @@
 # FC26 Lab — Guia PS5
 
+**Site no GitHub Pages:** [Abrir FC26 Lab](https://leoportogtr86.github.io/fc26-lab-ps5/)
+
 Guia pesquisável de comandos, dribles, finalizações e técnicas avançadas para EA SPORTS FC 26 no PS5.
 
 [Visitar o site publicado](https://fc26-lab-ps5.leoporto.chatgpt.site)
