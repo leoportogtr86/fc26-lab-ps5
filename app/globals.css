@@ -130,3 +130,23 @@ footer { min-height: 130px; padding: 34px clamp(24px, 5vw, 76px); border-top:1px
 }
 
 @media (prefers-reduced-motion: reduce) { html{scroll-behavior:auto}.ticker div,.controller-stage:after{animation:none}.command-card{transition:none} }
+
+/* The PS5 controller illustration remains the single visual highlight. */
+.platform-badge i,h1 em{box-shadow:none;text-shadow:none}
+.hero-copy:before,.scanline{display:none}
+.hero-meta{color:#aab4ab;font-size:12px;letter-spacing:.025em;text-transform:none}
+.topbar nav a{font-size:12px;letter-spacing:.035em}
+.category-tabs button,.favorite-filter,.filter-actions select{font-size:12px;letter-spacing:.015em;min-height:44px;text-transform:none;color:#acb5ad}
+.category-tabs button.active,.favorite-filter.active{color:var(--ink)}
+.results-line,.card-topline{color:#a2aba3;font-size:11px;letter-spacing:.03em}
+.command-card{background:var(--ink)}
+.command-card:hover{transform:none;box-shadow:none;background:var(--panel)}
+.hero-search input::placeholder{color:#9ea9a0}
+.hero-search input{font-size:16px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.controller-stage:after{animation:none}}
+@media(max-width:760px){
+  .hero-copy{padding-top:38px}
+  h1{font-size:clamp(48px,13.5vw,72px);line-height:.94}
+  .method{grid-template-columns:minmax(0,1fr);gap:24px}
+  .method h2{font-size:clamp(42px,13vw,64px);overflow-wrap:anywhere}
+}
