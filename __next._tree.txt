@@ -1,2 +1,3 @@
-:HL["/fc26-lab-ps5/_next/static/css/79a973059f1d7f03.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"d7y3NmfYaqo0ncuQ015Jo"}
+:HL["/fc26-lab-ps5/_next/static/chunks/1byzk4u7elz-l.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"7hUBpKE5-ZNhj9JHzAXPZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
